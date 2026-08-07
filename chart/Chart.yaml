@@ -1,0 +1,7 @@
+apiVersion: v2
+name: panope
+description: Panope - a Kubernetes client, deployed into the cluster
+type: application
+version: 0.12.4
+appVersion: "3.4.3"
+keywords: [kubernetes, dashboard, ui]
